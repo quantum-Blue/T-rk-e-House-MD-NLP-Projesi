@@ -1,0 +1,69 @@
+{
+  "alaycı": {
+    "precision": 0.6666666666666666,
+    "recall": 0.16666666666666666,
+    "f1-score": 0.26666666666666666,
+    "support": 24.0
+  },
+  "analitik": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4.0
+  },
+  "ciddi": {
+    "precision": 0.6666666666666666,
+    "recall": 0.04819277108433735,
+    "f1-score": 0.0898876404494382,
+    "support": 83.0
+  },
+  "diğer": {
+    "precision": 0.3,
+    "recall": 0.22105263157894736,
+    "f1-score": 0.2545454545454545,
+    "support": 95.0
+  },
+  "endişeli": {
+    "precision": 0.2777777777777778,
+    "recall": 0.10869565217391304,
+    "f1-score": 0.15625,
+    "support": 46.0
+  },
+  "kararlı": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 10.0
+  },
+  "nötr": {
+    "precision": 0.6552315608919382,
+    "recall": 0.9095238095238095,
+    "f1-score": 0.7617148554336989,
+    "support": 420.0
+  },
+  "panik": {
+    "precision": 0.21428571428571427,
+    "recall": 0.2727272727272727,
+    "f1-score": 0.24,
+    "support": 11.0
+  },
+  "şaşkın": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 4.0
+  },
+  "accuracy": 0.6011477761836442,
+  "macro avg": {
+    "precision": 0.30895870958764043,
+    "recall": 0.1918732004172163,
+    "f1-score": 0.19656273523280646,
+    "support": 697.0
+  },
+  "weighted avg": {
+    "precision": 0.5597783494158795,
+    "recall": 0.6011477761836442,
+    "f1-score": 0.5276760855398495,
+    "support": 697.0
+  }
+}

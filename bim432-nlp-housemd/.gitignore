@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model artifacts (büyük dosyalar)
+# BERT modelleri GitHub 100 MB tek dosya limitini aşar — yerel eğitim ile üretilir
+models/bert/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Klasik ML modelleri (joblib) repo'da kalır (~14 MB toplam)
+# models/classical/ commit edilir
+
+# Data — işlenmiş CSV'ler reproducibility için commit edilir (data_loader.py ile yeniden üretilebilir)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Gradio
+gradio_cached_examples/
+flagged/
+
+# Hugging Face cache
+~/.cache/huggingface/

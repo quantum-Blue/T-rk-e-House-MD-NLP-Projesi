@@ -1,0 +1,69 @@
+{
+  "açıklama": {
+    "precision": 0.6066252587991718,
+    "recall": 0.8960244648318043,
+    "f1-score": 0.7234567901234568,
+    "support": 327.0
+  },
+  "değerlendirme": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 52.0
+  },
+  "diğer": {
+    "precision": 0.65,
+    "recall": 0.4262295081967213,
+    "f1-score": 0.5148514851485149,
+    "support": 122.0
+  },
+  "hipotez": {
+    "precision": 0.6363636363636364,
+    "recall": 0.494949494949495,
+    "f1-score": 0.5568181818181818,
+    "support": 99.0
+  },
+  "soru": {
+    "precision": 0.6176470588235294,
+    "recall": 0.7241379310344828,
+    "f1-score": 0.6666666666666666,
+    "support": 29.0
+  },
+  "talimat": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0
+  },
+  "tanı": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 45.0
+  },
+  "tedavi": {
+    "precision": 0.6,
+    "recall": 0.2857142857142857,
+    "f1-score": 0.3870967741935484,
+    "support": 21.0
+  },
+  "şaka": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 2.0
+  },
+  "accuracy": 0.6040172166427547,
+  "macro avg": {
+    "precision": 0.34562621710959307,
+    "recall": 0.3141172983029765,
+    "f1-score": 0.3165433219944853,
+    "support": 697.0
+  },
+  "weighted avg": {
+    "precision": 0.5325369072212505,
+    "recall": 0.6040172166427547,
+    "f1-score": 0.5480195368004118,
+    "support": 697.0
+  }
+}

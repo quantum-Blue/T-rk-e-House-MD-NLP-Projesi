@@ -1,0 +1,11 @@
+{
+  "total_rows": 7281,
+  "seasons": 8,
+  "episodes": 146,
+  "speakers_after_normalize": 11,
+  "avg_text_length": 65.89314654580414,
+  "median_text_length": 62.0,
+  "sarcasm_positive_rate": 0.055761571212745505,
+  "top_speaker": "House",
+  "entity_count": 13239
+}
